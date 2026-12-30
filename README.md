@@ -73,7 +73,16 @@ python3 themask.py --restore --ssh user@example.com --remote /www
 No installation: a single file, standard library only (Python 3.6+).
 
 ```bash
-pip install paramiko   # optional, for SSH uploads with a password
+git clone https://forgejo.london.li/London088/THEMASK.git
+# or, from the GitHub mirror:
+git clone https://github.com/London44380/THEMASK.git
+cd THEMASK
+```
+
+Optional, for SSH uploads with a password:
+
+```bash
+pip install paramiko
 ```
 
 Without paramiko, SSH uploads go through the system `ssh`/`scp` commands instead.
