@@ -1,0 +1,15 @@
+[38;5;46m█████[0m [38;5;135m█   █[0m [38;5;46m█████[0m [38;5;135m█   █[0m [38;5;46m ███ [0m [38;5;135m ████[0m [38;5;46m█  █ [0m 
+[38;5;46m  █  [0m [38;5;135m█   █[0m [38;5;46m█    [0m [38;5;135m██ ██[0m [38;5;46m█   █[0m [38;5;135m█    [0m [38;5;46m█ █  [0m 
+[38;5;46m  █  [0m [38;5;135m█████[0m [38;5;46m████ [0m [38;5;135m█ █ █[0m [38;5;46m█████[0m [38;5;135m ███ [0m [38;5;46m██   [0m 
+[38;5;46m  █  [0m [38;5;135m█   █[0m [38;5;46m█    [0m [38;5;135m█   █[0m [38;5;46m█   █[0m [38;5;135m    █[0m [38;5;46m█ █  [0m 
+[38;5;46m  █  [0m [38;5;135m█   █[0m [38;5;46m█████[0m [38;5;135m█   █[0m [38;5;46m█   █[0m [38;5;135m█████[0m [38;5;46m█  █ [0m 
+[38;5;135m  Homepage replacement tool — v2.14[0m
+
+[i] This address only responds over http.
+[✓] THEMASK — page generated: /home/london/themask/site_preview/index.html
+Upload and replace the homepage in '/www'? [y/N] Password: 
+[~] Connecting via FTP to 127.0.0.1:2221...
+[✓] Old page backed up on the server: index_backup.html
+[✓] Uploaded: index.html
+[✓] Uploaded: mask.png
+[✓] Website updated via FTP in /www
